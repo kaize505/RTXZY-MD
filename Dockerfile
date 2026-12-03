@@ -8,6 +8,8 @@ RUN apt-get update && \
   apt-get upgrade -y && \
   rm -rf /var/lib/apt/lists/*
 
+WORKDIR /app
+
 COPY package.json .
 COPY script/node/check-version.js script/node/check-version.js
 
