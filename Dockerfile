@@ -9,6 +9,7 @@ RUN apt-get update && \
   rm -rf /var/lib/apt/lists/*
 
 COPY package.json .
+COPY script/node/check-version.js script/node/check-version.js
 
 RUN npm install
 
